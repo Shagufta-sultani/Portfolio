@@ -22,16 +22,18 @@ const Navbar = () => {
                   }
                 </div>
 
-                <div>
+               <div>
+                   <a href="./public/Shagufta_sultani.pdf" target='_blank'>
                     <button className='px-10 py-4 border border-zinc-800 
                     rounded-full flex items-center gap-2 cursor-pointer 
                     text-slate-500 hover:text-slate-800
                     hover:translate-y-1 transition duration-300'>
-                        Resume
+                        Resume 
                         <FaArrowRight className='text-gray-500 text-sm'>
 
                         </FaArrowRight>
                     </button>
+                    </a>
                 </div>
             </div>
 
@@ -42,3 +44,4 @@ const Navbar = () => {
 }
 
 export default Navbar
+
